@@ -52,7 +52,30 @@
       clearTimeout(deadline);
       clearTimeout(slowNotice);
       status.textContent = 'Request received. Opening your free trial access page…';
-      window.location.assign('/contact/thanks/');
+      // Count only a request confirmed by the server; never send form data to analytics.
+      var redirected = false;
+      function openTrial() {
+        if (redirected) return;
+        redirected = true;
+        window.location.assign('/contact/thanks/');
+      }
+      if (typeof window.gtag === 'function') {
+        // Give GA4 a brief opportunity to queue the event, but never block demo access.
+        setTimeout(openTrial, 1000);
+        try {
+          window.gtag('event', 'generate_lead', {
+            send_to: 'G-ZS4E43QH65',
+            lead_source: 'publicationflow_trial_request',
+            transport_type: 'beacon',
+            event_callback: openTrial,
+            event_timeout: 800
+          });
+        } catch (analyticsError) {
+          openTrial();
+        }
+      } else {
+        openTrial();
+      }
     } catch (error) {
       clearTimeout(deadline);
       clearTimeout(slowNotice);
