@@ -123,7 +123,7 @@
   .mobile-menu-btn span:nth-child(2) { top: 15px; }
   .mobile-menu-btn span:nth-child(3) { top: 21px; }
   .page-hero { padding: 86px 48px 74px; text-align: center; position: relative; overflow: hidden; background: linear-gradient(170deg, #0a2e2b 0%, #0d5c56 55%, #0f6b64 100%); }
-  .page-hero::before { content: ''; position: absolute; inset: 0; background-image: repeating-linear-gradient(-45deg, transparent, transparent 80px, rgba(196,155,60,0.04) 80px, rgba(196,155,60,0.04) 81px); }
+  .page-hero::before { content: ''; position: absolute; inset: 0; pointer-events: none; background-image: repeating-linear-gradient(-45deg, transparent, transparent 80px, rgba(196,155,60,0.04) 80px, rgba(196,155,60,0.04) 81px); }
   .page-hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(38px, 5.4vw, 64px); line-height: 1.04; color: #fff; max-width: 900px; margin: 0 auto 22px; position: relative; z-index: 1; }
   .page-hero h1 em { color: #c49b3c; font-style: italic; }
   .page-hero p { font-size: 19px; color: rgba(255,255,255,0.68); max-width: 780px; margin: 0 auto; line-height: 1.75; position: relative; z-index: 1; }
@@ -152,7 +152,7 @@
   .cta-band { background: #0a2e2b; color: #fff; text-align: center; padding: 76px 48px; }
   .cta-band h2 { color: #fff; max-width: 760px; margin-left: auto; margin-right: auto; }
   .cta-band p { color: rgba(255,255,255,.68); max-width: 660px; margin-left: auto; margin-right: auto; }
-  .btn-primary { display: inline-block; margin-top: 16px; padding: 15px 34px; border-radius: 8px; background: linear-gradient(135deg, #c49b3c, #a8832e); color: #fff; text-decoration: none; font-weight: 700; }
+  .btn-primary { display: inline-block; position: relative; z-index: 1; margin-top: 16px; padding: 15px 34px; border-radius: 8px; background: linear-gradient(135deg, #c49b3c, #a8832e); color: #fff; text-decoration: none; font-weight: 700; }
   .site-footer { background: #071e1c; padding: 48px 48px 32px; }
   .footer-inner { max-width: 1000px; margin: 0 auto 40px; display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 48px; }
   .footer-brand .nav-logo { display: inline-block; margin-bottom: 12px; }
