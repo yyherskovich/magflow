@@ -27,7 +27,7 @@ https://code.tidio.co/iyvdeiw59ir0j541zpgtjv8q6jgwgnir.js.
 The /demo/ page only forwards to the existing app and does not load the marketing widget.
 Keep the widget installation separate from the trial form endpoint and analytics.
 
-Online positioning: /online/ and the current Q&A are the current online feature overview.
+Online positioning: /blog/ combines the online feature overview and blog articles; /online/ redirects there for older links. The current Q&A provides additional details. The redirect page keeps analytics but does not need the marketing chat widget.
 Lead with online bookings, customers, flatplans, invoices, collections and reports.
 Production InDesign generation and specialized desktop tools use the desktop workflow.
 Do not claim feature-for-feature parity. The owner and current demo confirm AI-assisted bookings are available; verify specific capabilities before describing them.

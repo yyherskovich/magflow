@@ -26,7 +26,7 @@ Founder: Yaakov
 
 ## Current product information
 
-- Online edition: https://publicationflow.com/online/
+- Online features and blog: https://publicationflow.com/blog/
 - Overview: https://publicationflow.com/
 - About: https://publicationflow.com/about/
 - Questions and answers: https://publicationflow.com/qa/
@@ -34,4 +34,4 @@ Founder: Yaakov
 - Contact and trial: https://publicationflow.com/contact/
 - Workflows: https://publicationflow.com/solutions/
 
-The blog, online overview and current Q&A describe the online edition. The older tutorials describe desktop workflows.
+The combined features and blog page and current Q&A describe the online edition. The older tutorials describe desktop workflows.
