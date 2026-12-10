@@ -18,7 +18,7 @@ Original artwork in connected local folders stays in those folders; reduced-size
 
 Start Free Trial links to https://publicationflow.com/contact/. After a successful submission, https://publicationflow.com/contact/thanks/ has an Open Your Free Trial button to https://publicationflow.com/demo/. No credit card or waiting for a reply is required for the online demo.
 
-Published desktop plans are Starter at $100/month and Complete at $149/month, with a 30-day desktop trial. Contact PublicationFlow to confirm online account configuration and pricing.
+PublicationFlow Online costs $99 per month. The free interactive demo does not require a credit card. Contact PublicationFlow for subscription setup.
 
 Contact: info@publicationflow.com
 Phone: 718-705-4939
@@ -34,4 +34,4 @@ Founder: Yaakov
 - Contact and trial: https://publicationflow.com/contact/
 - Workflows: https://publicationflow.com/solutions/
 
-The tutorials and historical blog guides describe desktop workflows. The online overview and current Q&A describe the online edition.
+The blog, online overview and current Q&A describe the online edition. The older tutorials describe desktop workflows.

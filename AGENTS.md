@@ -14,7 +14,7 @@ before committing or publishing. Do not add another analytics loader or send a
 second manual page_view event: Google's config command already sends pageviews.
 
 Marketing updates: keep Tutorials out of navigation while it covers the desktop version.
-Trial buttons should say Start Free Trial and link to /contact/. Preserve the form
+Use a discreet Free Trial navigation link to /contact/. Preserve the form
 confirmation at /contact/thanks/ with its immediate-access button to /demo/.
 Present the online option as the online demo, with professional, factual copy. Avoid
 unverified feature claims and unfinished/development wording. Keep the ACP Associate Member badge
@@ -30,6 +30,6 @@ Keep the widget installation separate from the trial form endpoint and analytics
 Online positioning: /online/ and the current Q&A are the current online feature overview.
 Lead with online bookings, customers, flatplans, invoices, collections and reports.
 Production InDesign generation and specialized desktop tools use the desktop workflow.
-Do not claim feature-for-feature parity or describe planned AI booking as already available.
-Published $100/$149 plans are desktop plans; confirm online pricing with the owner.
+Do not claim feature-for-feature parity. The owner and current demo confirm AI-assisted bookings are available; verify specific capabilities before describing them.
+The owner confirmed one public online subscription price of $99/month. Do not publish legacy desktop plan prices.
 Keep public copy and FAQ structured data consistent.
