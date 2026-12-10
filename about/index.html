@@ -193,9 +193,14 @@
   }
   .nav-hidden { transform: translateY(-100%); }
 
-.about-acp a{display:inline-block;margin-top:12px;max-width:100%;}.about-acp img{display:block;width:160px;max-width:100%;height:auto;}.about-acp a:focus-visible{outline:2px solid #0d5c56;outline-offset:4px;}
 
-.about-acp{display:flex;align-items:center;gap:18px;padding:14px 0;margin:4px 0 22px;border-bottom:1px solid #d5e0df;}.about-acp a{flex:0 0 auto;margin:0;}.about-acp img{width:156px;}.about-acp p{font-size:14px;line-height:1.55;margin:0;color:#49615e;}@media(max-width:520px){.about-acp{flex-wrap:wrap;gap:10px;}.about-acp img{width:145px;}}
+
+.page-hero::before{pointer-events:none;}
+.about-hero-acp{display:inline-flex;align-items:center;justify-content:center;gap:12px;margin:26px auto 0;position:relative;z-index:1;color:rgba(255,255,255,.8);font-size:13px;line-height:1.4;text-decoration:none;}
+.about-hero-acp-logo{display:block;background:#fff;border-radius:4px;padding:6px 9px;line-height:0;}
+.about-hero-acp-logo img{display:block;width:126px;height:auto;}
+.about-hero-acp:hover{color:#fff;}.about-hero-acp:focus-visible{outline:2px solid #c49b3c;outline-offset:5px;}
+@media(max-width:480px){.about-hero-acp{gap:9px;font-size:12px;margin-top:20px;}.about-hero-acp-logo img{width:110px;}}
 </style>
 <link rel="stylesheet" href="/assets/site-updates.css">
 </head>
@@ -219,6 +224,7 @@
 <section class="page-hero">
   <h1>Magazine ad management software for <em>ad-heavy publishers</em></h1>
   <p>PublicationFlow connects ad bookings, customers, flatplans and billing in an online workspace, with a desktop option for established production workflows.</p>
+  <a class="about-hero-acp" href="https://www.communitypublishers.com/associate-partners" target="_blank" rel="noopener noreferrer" aria-label="PublicationFlow is an Associate Member of the Association of Community Publishers (opens in a new tab)"><span class="about-hero-acp-logo"><img src="/images/acp-logo.png" alt="Association of Community Publishers" width="180" height="42"></span><span>ACP Associate Member</span></a>
 </section>
 
 <section class="section section-soft">
@@ -226,7 +232,6 @@
     <div>
       <div class="label">Why it was built</div>
       <h2>Born from real layout work, not a software wish list.</h2>
-      <aside class="about-acp" aria-label="Industry membership"><a href="https://www.communitypublishers.com/associate-partners" target="_blank" rel="noopener noreferrer"><img src="/images/acp-logo.png" alt="Association of Community Publishers" width="180" height="42"></a><p>PublicationFlow is an <strong>Associate Member of the Association of Community Publishers (ACP).</strong></p></aside>
       <p>PublicationFlow started with a problem Yaakov, our founder, knew personally. As a graphic artist, he was laying out ad-heavy publications manually, page by page. When a late ad came in or a customer changed placement, he had to shift page after page just to keep the issue together.</p>
       <p>The first version was a desktop program, originally called LayoutSystem, built to solve that layout pressure. As publishers began using it, their requests shaped the system further: reservation lists, recurring bookings, customer history, proofing, private reminder emails, invoicing, Xero exports, payment workflows, and activity tracking that now work together in one production workflow.</p>
       <p>Today, PublicationFlow also brings day-to-day publishing work online. Your team can manage bookings, customer records, visual flatplans, invoices, collections and reports in a browser. Our original desktop edition is still available for publishers who prefer local production or need its specialized tools. <a href="/blog/desktop-edition/">Read about the desktop edition and watch its original demonstrations.</a></p>
