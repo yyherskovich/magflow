@@ -201,6 +201,11 @@
 .about-hero-acp-logo img{display:block;width:126px;height:auto;}
 .about-hero-acp:hover{color:#fff;}.about-hero-acp:focus-visible{outline:2px solid #c49b3c;outline-offset:5px;}
 @media(max-width:480px){.about-hero-acp{gap:9px;font-size:12px;margin-top:20px;}.about-hero-acp-logo img{width:110px;}}
+
+.page-hero h1{max-width:1120px;font-size:clamp(34px,4.5vw,62px);line-height:1.12;letter-spacing:-.022em;}
+.about-title-line{display:block;}
+@media(min-width:960px){.page-hero{padding-top:76px;padding-bottom:64px;}.about-title-line{white-space:nowrap;}}
+@media(max-width:600px){.page-hero h1{font-size:clamp(28px,7vw,38px);line-height:1.16;}.about-title-line{display:inline;}}
 </style>
 <link rel="stylesheet" href="/assets/site-updates.css">
 </head>
@@ -222,7 +227,7 @@
 </nav>
 
 <section class="page-hero">
-  <h1>Magazine ad management software for <em>ad-heavy publishers</em></h1>
+  <h1><span class="about-title-line">Magazine ad management software</span> <span class="about-title-line">for <em>ad-heavy publishers</em></span></h1>
   <p>PublicationFlow connects ad bookings, customers, flatplans and billing in an online workspace, with a desktop option for established production workflows.</p>
   <a class="about-hero-acp" href="https://www.communitypublishers.com/associate-partners" target="_blank" rel="noopener noreferrer" aria-label="PublicationFlow is an Associate Member of the Association of Community Publishers (opens in a new tab)"><span class="about-hero-acp-logo"><img src="/images/acp-logo.png" alt="Association of Community Publishers" width="180" height="42"></span><span>ACP Associate Member</span></a>
 </section>
