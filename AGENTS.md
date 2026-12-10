@@ -31,5 +31,5 @@ Online positioning: /blog/ combines the online feature overview and blog article
 Lead with online bookings, customers, flatplans, invoices, collections and reports.
 Production InDesign generation and specialized desktop tools use the desktop workflow.
 Do not claim feature-for-feature parity. The owner and current demo confirm AI-assisted bookings are available; verify specific capabilities before describing them.
-The owner confirmed one public online subscription price of $99/month. Do not publish legacy desktop plan prices.
+The owner confirmed a regular online subscription price of $99/month and a limited-time promotional price of $89.99/month. Keep the offer consistent across visible copy and structured data. Do not invent an expiration date or renewal terms. Do not publish legacy desktop plan prices.
 Keep public copy and FAQ structured data consistent.
