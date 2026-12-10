@@ -13,7 +13,7 @@ all pages for missing, incorrect, or duplicate tags. Keep this check passing
 before committing or publishing. Do not add another analytics loader or send a
 second manual page_view event: Google's config command already sends pageviews.
 
-Marketing updates: keep Tutorials out of navigation while it covers the desktop version.
+Marketing updates: keep the primary website focused on PublicationFlow Online. Keep all Q&A content and FAQPage structured data on /qa/ only. The original desktop edition has a dedicated detailed article and videos at /blog/desktop-edition/, linked from About, Blog and Q&A; /tutorials/ redirects to the videos. Do not add a desktop or tutorials main navigation item.
 Use a discreet Free Trial navigation link to /contact/. Preserve the form
 confirmation at /contact/thanks/ with its immediate-access button to /demo/.
 Present the online option as the online demo, with professional, factual copy. Avoid
@@ -27,7 +27,7 @@ https://code.tidio.co/iyvdeiw59ir0j541zpgtjv8q6jgwgnir.js.
 The /demo/ page only forwards to the existing app and does not load the marketing widget.
 Keep the widget installation separate from the trial form endpoint and analytics.
 
-Online positioning: /blog/ combines the online feature overview and blog articles; /online/ redirects there for older links. The current Q&A provides additional details. The redirect page keeps analytics but does not need the marketing chat widget.
+Online positioning: /blog/ combines the online feature overview and blog articles; /online/ redirects there for older links. The current Q&A provides additional details. Redirect pages keep analytics but do not need the marketing chat widget.
 Lead with online bookings, customers, flatplans, invoices, collections and reports.
 Production InDesign generation and specialized desktop tools use the desktop workflow.
 Do not claim feature-for-feature parity. The owner and current demo confirm AI-assisted bookings are available; verify specific capabilities before describing them.

@@ -34,4 +34,4 @@ Founder: Yaakov
 - Contact and trial: https://publicationflow.com/contact/
 - Workflows: https://publicationflow.com/solutions/
 
-The combined features and blog page and current Q&A describe the online edition. The older tutorials describe desktop workflows.
+The combined features and blog page describes the online edition. All frequently asked questions are centralized at https://publicationflow.com/qa/. The original desktop edition, formerly LayoutSystem, is available on request; its comprehensive feature guide and six original videos are at https://publicationflow.com/blog/desktop-edition/. The older tutorials URL redirects to that guide.
