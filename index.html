@@ -384,6 +384,15 @@
 @media(max-width:768px){.hero-screenshot{width:100%;max-width:100%;margin:0;}}
 
 .offer-regular{font-size:16px;color:#627572;margin:12px 0 3px;}.offer-current{font-size:26px;color:#0a2e2b;margin:0 0 4px;}.offer-note{font-size:13px;color:#526964;margin:0 0 12px;}
+
+/* A discreet professional membership mark, separate from the calls to action. */
+.hero .trust-line{margin-top:24px;color:rgba(255,255,255,.72);}
+.hero-acp{display:inline-flex;align-items:center;gap:11px;margin-top:19px;color:rgba(255,255,255,.78);font-size:12px;line-height:1.4;text-decoration:none;max-width:100%;}
+.hero-acp-logo{display:block;background:#fff;border-radius:4px;padding:6px 8px;line-height:0;flex-shrink:0;}
+.hero-acp-logo img{display:block;width:126px;height:auto;max-width:100%;}
+.hero-acp:hover{color:#fff;}.hero-acp:focus-visible{outline:2px solid #c49b3c;outline-offset:4px;}
+@media(max-width:900px){.hero-acp{margin-top:16px;}}
+@media(max-width:480px){.hero-acp{gap:8px;font-size:11px;}.hero-acp-logo img{width:108px;}.hero .trust-line{margin-top:18px;}}
 </style>
 <script type="application/ld+json">
 {
@@ -430,6 +439,10 @@
         <a class='btn btn-ghost' href="/blog/">View features</a>
       </div>
       <div class="trust-line">Free online demo; no credit card required.</div>
+      <a class="hero-acp" href="https://www.communitypublishers.com/associate-partners" target="_blank" rel="noopener noreferrer" aria-label="PublicationFlow is an Associate Member of the Association of Community Publishers (opens in a new tab)">
+        <span class="hero-acp-logo"><img src="/images/acp-logo.png" alt="Association of Community Publishers" width="180" height="42"></span>
+        <span>ACP Associate Member</span>
+      </a>
     </div>
     <div class="hero-visual">
       <img src="/images/blog/flatplan.jpg" alt="PublicationFlow Online flatplan showing actual ad artwork and page assignments" class="hero-screenshot" decoding="async">
