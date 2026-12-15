@@ -105,7 +105,7 @@ body:has(.pf-tour-dialog[open]) { overflow: hidden; }
   cursor: pointer;
 }
 .pf-tour-bar button:hover { background: #ffffff1f; }
-.pf-tour-frame { position: relative; padding-bottom: 56.25%; background: #000; }
+.pf-tour-frame { position: relative; min-height: 200px; padding-bottom: 56.25%; background: #000; }
 .pf-tour-frame iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
 @media (max-width: 540px), (max-height: 420px) {
   .pf-tour-bar strong { display: none; }
